@@ -1,2 +1,1 @@
-Welcome to the github wiki!
-[test](https://www.camping-portland.fr)
+Le camping Portland est un superbe établissement situé à Port en Bessin dans le Calvados. Ce camping 4 étoiles est entre les plages de 
