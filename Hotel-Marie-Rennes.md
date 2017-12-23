@@ -1,0 +1,5 @@
+Hotel Marie est un établissement hôtelier 4 étoiles situé en Ile et Vilaine. Au coeur de Rennes, vous aurez tout le confort offert par un 4 étoiles. Vous serez parfaitement à même de profiter au mieux de votre séjour en Bretagne grâce aux nombreux équipements de l'hôtel. Vous pourrez par exemple garer votre voiture dans le parking privé sécurisé de l'hôtel. 
+L'hôtel propose une multitude de chambres : 36 au total, ainsi que plusieurs suites vous permettant de bénéficier d'un jacuzzi privatif ainsi que d'un balcon. 
+Le restaurant de l'hôtel est semi-gastronomique, vous pourrez y gouter une multitudes de bons petits plats de la région Bretagne : crêpes, galettes, fruits de mer, poissons, ... Un bar est aussi présent et ses équipes sauront vous servir tous les cocktails de vos rêves
+
+Pour en savoir plus, rendez-vous sur le site internet de l'[Hôtel Marie](https://hotel-marie.com/)
