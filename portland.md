@@ -1,1 +1,0 @@
-description [Camping Portland](https://www.camping-portland.fr/)
