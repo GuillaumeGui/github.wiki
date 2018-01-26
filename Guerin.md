@@ -1,1 +1,1 @@
-description[Filtres Guerin](https://filtres-guerin.fr/)
+Filtres Guérin est une entreprise du groupe Drouault Industries. Cette entreprise crée des filtres métalliques à destination d'autres professionnels de différents secteurs : nucléaire, automobile, agroalimentaire. Leur savoir-faire et leur professionnalisme permettent de vous fournir des résultats de qualité pour vos pièces filtrantes et autres éléments métalliques. Rendez-vous sur le site internet officiel de Filtres Guerin pour en savoir plus : [Filtres Guerin](https://filtres-guerin.fr/)
