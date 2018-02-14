@@ -2,6 +2,6 @@
 
 Le camping Portland est un superbe établissement situé à Port en Bessin dans le Calvados. Ce camping 4 étoiles est entre les plages de Juno Beach et de Omaha Beach. Bien que la thématique soit complètement différente de celle de ce Github, il faut savoir que Github permet aux développeur WordPress de créer des Plugin et donc d'améliorer des sites comme celui du [Camping Portland](https://www.camping-portland.fr/). 
 
-## Nouvelles technologies et camping en Normandie
+## Nouvelles technologies et camping en Normandie, une association hors du commun
 
 D'autre part, tourisme et nouvelles technologies sont très liés. On pense régulièrement au besoin de wifi de la part des internautes mais cela va plus loin. Réalité virtuelle, 3D, logiciels innovants tels que les conciergeries digitales font leur apparition. Ils permettent de moderniser le tourisme et d'offrir une nouvelle approche aux clients du camping. Depuis leur mobil-home ou leur tente, ils peuvent ainsi envoyer des mails, aller sur Netflix, regardes des films stockés dans le Cloud. Ces nouveaux comportements sont à prendre en compte et permettent de diversifier encore le portefeuilles d'activités du camping qui va au-delà de la simple piscine, de l'air de jeux et des terrains de sport. 
